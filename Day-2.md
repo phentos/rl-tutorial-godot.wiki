@@ -16,3 +16,4 @@ match foo:
   _:
     "foobar"
 ```
+Godot 4's `match` is very strict, and since I was trying to match inheritance classes for the event handler's actions as they were instantiated in `_process` they couldn't be matched as I assumed (i.e. `match action: MovementAction:`). It seems necessary to use `if action is MovementAction` like the tutorial did.
