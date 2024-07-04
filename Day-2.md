@@ -3,7 +3,8 @@
 - Need to keep thinking about the [command pattern](https://refactoring.guru/design-patterns/command)
 
 # Progress
-- [ ] Start by walking through [Part 1](https://selinadev.github.io/05-rogueliketutorial-01/) to review and rebuild the scene tree (since I lost it scuffing the project on [[Day 1]]).
+- [x] Start by walking through [Part 1](https://selinadev.github.io/05-rogueliketutorial-01/) to review and rebuild the scene tree (since I lost it scuffing the project on [[Day 1]]).
+- [ ] Start [Part 2](https://selinadev.github.io/06-rogueliketutorial-02/)
 
 # Issues
 # Thoughts
