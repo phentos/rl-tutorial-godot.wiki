@@ -9,14 +9,18 @@
 # Issues
 # Thoughts
 ## `match`
-Behaves like `Rust`! Awesome!
+Behaves like `Rust`, awesome! It even supports pattern matching and wildcards:
 ```gd
 match foo:
   "apple":
-    pass
+    print("what")
+  ["foo", "bar"]:
+    print("foobar")
+  [_, "bar"]:
+    print("where'd foo go")
   _:
-    "foobar"
+    "foo"
 ```
-Godot 4's `match` is very strict, and since I was trying to match inheritance classes for the event handler's actions as they were instantiated in `_process` they couldn't be matched as I assumed (i.e. `match action: MovementAction:`). It seems necessary to use `if action is MovementAction` like the tutorial did.
+Godot 4's `match` is very strict, and since I was trying to match inheritance classes for the event handler's actions as they were instantiated in `_process` they couldn't be matched as I assumed (i.e. `match action: MovementAction:`). It seems necessary to use `if action is MovementAction` (like the tutorial does) since `is` also scans inheritance for equality.
 ## Extends/inherits
 While setting up the `Entity` resource generic, I noticed the `_init()` was referring to variables not defined. I assumed this was due to the `Sprite2D` it extended having them, which was partially true -- for example, `modulate` was actually 2 levels up, [inside CanvasItem](https://docs.godotengine.org/en/stable/classes/class_canvasitem.html#class-canvasitem-property-modulate).
