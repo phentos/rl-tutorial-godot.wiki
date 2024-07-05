@@ -4,9 +4,11 @@
 
 # Progress
 - [x] Start by walking through [Part 1](https://selinadev.github.io/05-rogueliketutorial-01/) to review and rebuild the scene tree (since I lost it scuffing the project on [[Day 1]]).
-- [ ] Start [Part 2](https://selinadev.github.io/06-rogueliketutorial-02/)
+Moved through [Part 2](https://selinadev.github.io/06-rogueliketutorial-02/) up to creating a tile class. I had missed having dedicated `definitions` inside `assets`, so fixed that partway. Bummer that GDScript doesn't have higher order functions like `map` -- curious about personal library options. Maybe put it in the `utils` script to abstract away the loop, lol.
 
 # Issues
+After grappling with understanding command pattern, now I'm not *super* comfortable with resources. Review that for [[Day 3]]. 
+
 # Thoughts
 ## `match`
 Behaves like `Rust`, awesome! It even supports pattern matching and wildcards:
