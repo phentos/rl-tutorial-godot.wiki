@@ -1,7 +1,7 @@
 # Restrospective
 # Progress
 - [x] Continue [Part 2](https://selinadev.github.io/06-rogueliketutorial-02/) beginning at the creation of `tile.gd`
-- 
+- Completed Part 2. Onward to [Part 3](https://selinadev.github.io/07-rogueliketutorial-03/) for [[Day 4]].
 # Thoughts
 ## Helper functions in Godot
 While implementing `map_data.gd` I got to the `is_in_bounds` function, which @SelinaDev implemented via a simple set of comparisons. I prefer `clamp`, which does exist in Godot, but I decided to take the moment to also implement `map` and figure out how global helpers get implemented generally. Turns out that's via [autoload singletons](https://docs.godotengine.org/en/stable/tutorials/scripting/singletons_autoload.html). Normally, all script content has to be associated with a class, which in turn is likely attached to a node somewhere -- but its also possible to add a script to the `autoload` section of the *project*. When the functions inside it are `static` they become available everywhere in the project. So I set that via a script I'm calling `Handy`. 
