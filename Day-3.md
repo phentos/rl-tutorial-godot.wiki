@@ -18,6 +18,7 @@ func is_in_bounds(coordinate: Vector2i) -> bool:
 
   return false not in Handy.mapv(clamp_assert, comparisons)
 ```
- 
+## Main loop
+This part swapped `_process` with `_phyics_process` in the game script in support of a later player camera. The difference is that [physics processing](https://docs.godotengine.org/en/stable/classes/class_node.html#class-node-private-method-physics-process) happens every physics frame with a constant delta, whereas base processing is variable delta every frame.
 
 # Issues
