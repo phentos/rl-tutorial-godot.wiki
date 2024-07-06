@@ -25,5 +25,7 @@ func _carve_tile(dungeon: MapData, x: int, y: int) -> void:
     .get_tile(tile_position)\
     .set_tile_type(dungeon.tile_types.floor)
 ```
+## Side effects concerns
+@SelinaDev chose to pass around the `dungeon: MapData` as an argument in the generation process, which I find a bit sus. But now (updating `generate_dungeon` to implement the randomization), we're also passing in the `player: Entity`, with the purpose of updating the player's position correctly in the updated map. That's an out of scope side effect in my view that I'm not a fan of, but once again I'll be shelving the concern to see how things develop going forward.  
 
 # Issues
