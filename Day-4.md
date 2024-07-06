@@ -4,6 +4,7 @@ A lot was added on [[Day 3]], so I'll definitely be reviewing the project struct
 # Progress
 - [x] Don't forget review ^
 - [x] Begin [Part 3](https://selinadev.github.io/07-rogueliketutorial-03/)
+- Completed Part 3. Onward to [Part 4](https://selinadev.github.io/08-rogueliketutorial-04/) during [[Day 5]].
 # Thoughts
 ## "exported configuration variables"
 Need to look this up later:
@@ -29,3 +30,4 @@ func _carve_tile(dungeon: MapData, x: int, y: int) -> void:
 @SelinaDev chose to pass around the `dungeon: MapData` as an argument in the generation process, which I find a bit sus. But now (updating `generate_dungeon` to implement the randomization), we're also passing in the `player: Entity`, with the purpose of updating the player's position correctly in the updated map. That's an out of scope side effect in my view that I'm not a fan of, but once again I'll be shelving the concern to see how things develop going forward.  
 
 # Issues
+Rooms aren't all connected -- since I didn't look closely at the overall generation process, I'm not sure this isn't my fault. I'll start [[Day 5]] by making sure I have a good grasp of the current generation state.
