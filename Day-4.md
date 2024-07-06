@@ -7,18 +7,18 @@ A lot was added on [[Day 3]], so I'll definitely be reviewing the project struct
 # Thoughts
 ## "exported configuration variables"
 Need to look this up later:
-```gd
+```gdscript
 @export_category("Map Dimensions")
 @export var map_width: int = 80
 @export var map_height: int = 45
 ```
 ## Partial application
 Doesn't look to be supported natively, but I achieved it via lambda:
-```gd
+```gdscript
 Handy.map(func(r) : _carve_room(dungeon, r), rooms)
 ```
 My readability in this language is probably suffering since I'm in a functional programmer mode still, but for now this feels better to me to write. For example, the use of slashes here let me pretend I'm still in Rust lol.
-```gd
+```gdscript
 func _carve_tile(dungeon: MapData, x: int, y: int) -> void:
   var tile_position = Vector2i(x, y)
   dungeon\
