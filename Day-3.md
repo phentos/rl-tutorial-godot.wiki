@@ -22,3 +22,10 @@ func is_in_bounds(coordinate: Vector2i) -> bool:
 This part swapped `_process` with `_phyics_process` in the game script in support of a later player camera. The difference is that [physics processing](https://docs.godotengine.org/en/stable/classes/class_node.html#class-node-private-method-physics-process) happens every physics frame with a constant delta, whereas base processing is variable delta every frame.
 
 # Issues
+While verifying the bound enforcer, I encountered a false failure when the character ran off the screen. The map extended off the screen because the rendered window was too small to show it:  
+
+<img src="https://github.com/phentos/rl-tutorial-godot/assets/40075433/40242cb8-0ab5-4a93-80d0-f4b34310f57e" width="400" height="300">
+
+<img src="https://github.com/phentos/rl-tutorial-godot/assets/40075433/768d84c7-b4e5-4285-a139-0e0d8dcd977b" width="400" height="300">
+
+I'm not sure how to manage window size and map display, but I think that'll be introduced later so I'll set it aside for now.
