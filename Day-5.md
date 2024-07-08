@@ -6,6 +6,6 @@ I reviewed the map generation and decided not to fuss with it.
 # Progress
 - [x] Review map generation
 - [x] Finished [Part 4](https://selinadev.github.io/08-rogueliketutorial-04/)
-- [ ] Starting [Part 5](https://selinadev.github.io/09-rogueliketutorial-05/).
+- Starting [Part 5](https://selinadev.github.io/09-rogueliketutorial-05/) on [[Day 6]].
 # Thoughts
 # Issues
