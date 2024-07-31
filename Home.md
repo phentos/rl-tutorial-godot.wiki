@@ -6,6 +6,8 @@ I'm using the wiki to track my progress!
 - [[Day 3]]
 - [[Day 4]]
 - [[Day 5]]
+- [[Day 6]]
+- [[Day 7]]
 
 ## References
 - [RL Tutorial Godot](https://selinadev.github.io/05-rogueliketutorial-01/)
